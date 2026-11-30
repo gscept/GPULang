@@ -75,7 +75,7 @@ sampler_state MyImmutableSampler
 
 render_state MyRenderState
 {
-    FrontStencil.ReferenceMask = 0xFF;
+    StencilFront.Reference = 0xFF;
     BlendEnabled[0] = true;
     DepthTestFunction = Greater;
     DepthWriteEnabled = false;
